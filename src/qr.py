@@ -7,7 +7,7 @@ import os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE = os.path.join(ROOT, "artes", "qr-grupo.png")
-LINK_PADRAO = "https://chat.whatsapp.com/LNCynEcFzkq0K4CJgbHRn5"   # link que ele mandou em 14/11/2026 (o de 14/09 parou de funcionar)
+LINK_PADRAO = "https://chat.whatsapp.com/CbuP4YYED3zKnD1ZB6SIYL?mode=gi_t"   # link que ele mandou em 13/12/2026 (o de 14/11 saiu de uso)
 
 
 def imagem(link: str = LINK_PADRAO, tamanho: int = 150):
